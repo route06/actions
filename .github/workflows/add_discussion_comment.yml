@@ -87,7 +87,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Prepare Ubuntu CA trust
-        uses: route06/actions/prepare-ubuntu-ca@aa6b218e4bc5445f54d3649a04297af5e1ce7458 # temporary CA mitigation
+        uses: route06/actions/prepare-ubuntu-ca@29ce768ee09f6e3d1313bdcb4e6cd3d2099b4f76 # temporary CA mitigation
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Add Comment
