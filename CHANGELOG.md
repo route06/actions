@@ -1,5 +1,14 @@
 # Changelog
 
+## [v2.7.13](https://github.com/route06/actions/compare/v2.7.12...v2.7.13) - 2026-12-08
+
+### Maintenance :technologist:
+- build(deps): bump the codeql-action group with 3 updates by @dependabot[bot] in https://github.com/route06/actions/pull/183
+- build(deps): bump Songmu/tagpr from 1.21.4 to 1.22.0 by @dependabot[bot] in https://github.com/route06/actions/pull/184
+- build(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 by @dependabot[bot] in https://github.com/route06/actions/pull/185
+- build(deps): bump route06/actions/prepare-ubuntu-ca from aa6b218e4bc5445f54d3649a04297af5e1ce7458 to 29ce768ee09f6e3d1313bdcb4e6cd3d2099b4f76 by @dependabot[bot] in https://github.com/route06/actions/pull/186
+- build(deps): bump actions/dependency-review-action from 5.0.0 to 5.0.1 by @dependabot[bot] in https://github.com/route06/actions/pull/187
+
 ## [v2.7.12](https://github.com/route06/actions/compare/v2.7.11...v2.7.12) - 2026-11-12
 
 ### Other Changes
