@@ -35,7 +35,7 @@ jobs:
 
     steps:
       - name: Prepare Ubuntu CA trust
-        uses: route06/actions/prepare-ubuntu-ca@29ce768ee09f6e3d1313bdcb4e6cd3d2099b4f76 # temporary CA mitigation
+        uses: route06/actions/prepare-ubuntu-ca@92dcf0e9f701038dde3521bfd8c14e991ead8432 # temporary CA mitigation
 
       - name: Add the author as an assignee
         env:
